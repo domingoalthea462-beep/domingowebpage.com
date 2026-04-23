@@ -1,0 +1,62 @@
+ul{
+	list-style: none;
+	display: flex;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+	gap: 15px;
+}
+
+li{
+	padding: 0 15px;
+}
+
+ul li:nth-child(2){
+	margin-left:auto;
+}
+
+a{
+	text-decoration: none;
+	font-size:18px ;
+	color:#000;
+	font-weight:bold ;
+	font-style:italic ;
+	padding:10px;
+	border-radius:2px ;
+	transition:0.3s ease ;
+}
+.portfolio-nav{
+	list-style-type: none;
+	padding-left: 0;
+}
+
+.portfolio-nav li{
+	display: inline-block;
+	margin-right: 15px;
+}
+
+a:hover{
+	background-color: red;
+	color: white;
+}
+
+img{
+	height: 40px;
+	border-radius: 50%;
+}
+body{
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+header{
+	background-color: #fffoo;
+	padding: 10px;
+	position: flex;
+	width: 1s9vw;
+	top:0;
+	z-index: 1000;
+	min-height: 3vh;
+}
